@@ -1,4 +1,3 @@
 # Square-man
-# Square-man
-# Square-man
-# Square-man
+It is (not) pac-man 
+(batteries also not included)
